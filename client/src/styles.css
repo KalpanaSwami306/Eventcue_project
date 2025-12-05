@@ -1,0 +1,34 @@
+body { font-family: Inter, system-ui, Arial; margin:0; color:#222; }
+.header { display:flex; justify-content:flex-end; padding:16px 24px; background:#fafafa; border-bottom:1px solid #eee; }
+.brand { font-weight:700; font-size:18px; margin-left:auto; }
+.page .hero { padding:60px; text-align:center; }
+.primary { background:#2563eb; color:white; border:none; padding:10px 16px; border-radius:6px; cursor:pointer; }
+.small { padding:8px; margin-bottom:12px; }
+.creator-wrap { display:flex; gap:16px; padding:16px; }
+.slides-aside { width:160px; border-right:1px solid #eee; padding:8px; }
+.thumb { background:#fff; padding:8px; margin-bottom:8px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; border:1px solid #eee; }
+.thumb.active { border-color:#2563eb; }
+.slide-editor { flex:1; padding:8px; }
+.controls { width:320px; padding:8px; border-left:1px solid #eee; }
+.title-input { width:100%; padding:8px; font-size:18px; margin-bottom:8px; }
+.question-area { width:100%; min-height:80px; padding:8px; margin-bottom:8px; resize:vertical; }
+.options-row { display:flex; gap:8px; flex-wrap:wrap; }
+.option-item { display:flex; align-items:center; gap:6px; }
+.preview { margin-top:16px; }
+.preview-card { border:1px solid #eee; padding:8px; border-radius:6px; }
+.preview-options { display:flex; gap:8px; margin-top:8px; }
+.preview-opt { padding:6px 10px; background:#f3f4f6; border-radius:6px; }
+
+.presenter { display:flex; gap:16px; padding:16px; }
+.presenter-main { flex:1; }
+.presenter-controls { width:320px; }
+.audience { padding:20px; }
+.audience-options { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+.aud-btn { padding:10px 14px; border-radius:8px; border:1px solid #ddd; background:#fff; cursor:pointer; }
+.aud-btn.disabled { opacity:0.6; pointer-events:none; }
+@media (max-width: 800px) {
+  .creator-wrap { flex-direction:column; }
+  .controls { width:100%; border-left:none; border-top:1px solid #eee; }
+  .slides-aside { width:100%; display:flex; gap:8px; overflow:auto; }
+  .presenter { flex-direction:column; }
+}
